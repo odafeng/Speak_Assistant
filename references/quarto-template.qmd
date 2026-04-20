@@ -1,0 +1,165 @@
+---
+title: "{{TITLE}}"
+subtitle: "{{SUBTITLE}}"
+author: "Shih-Feng Huang, MD"
+institute: "Division of Colorectal Surgery, Kaohsiung Veterans General Hospital"
+date: "{{DATE}}"
+format:
+  revealjs:
+    theme: simple
+    transition: fade
+    slide-number: true
+    chalkboard: false
+    incremental: false
+    preview-links: auto
+    logo: ""
+    footer: "{{FOOTER}}"
+    width: 1280
+    height: 720
+    code-line-numbers: false
+bibliography: references.bib
+csl: https://www.zotero.org/styles/vancouver
+---
+
+## Outline {.smaller}
+
+- Background & rationale
+- Aim
+- Methods
+- Results
+- Discussion
+- Take-home
+
+::: {.notes}
+This is a placeholder for speaker notes. The word count in this block determines
+the estimated duration of the slide. At 150 wpm, roughly 150 words equals 1 minute.
+Replace this entire block with the actual script, in the language you will present in.
+:::
+
+---
+
+## Background
+
+- Key context point one
+- Key context point two [@citekey1]
+- Motivating gap [@citekey2]
+
+FIGURE_PLACEHOLDER: conceptual schematic of the problem, 16:9, ~60% slide width
+
+::: {.notes}
+Write what you will actually say on this slide. Keep each sentence to what a
+listener can parse in real time. Embed citations inline as @citekey — Quarto
+will resolve them to superscripted numbers on the slide and a references page
+at the end. Do not worry about the figure yet; that placeholder tells you where
+to drop the real image later.
+:::
+
+---
+
+## Aim
+
+We aimed to **answer one specific question**: {{TAKE_HOME_QUESTION}}
+
+::: {.notes}
+Keep the aim slide short. Say the question. One sentence. Move on. Most speakers
+over-explain the aim and lose the audience before even starting the methods.
+:::
+
+---
+
+## Methods
+
+::: {.columns}
+::: {.column width="50%"}
+**Design**
+
+- Retrospective cohort
+- Single tertiary center
+- Inclusion: ...
+- Exclusion: ...
+:::
+::: {.column width="50%"}
+**Analysis**
+
+- Primary outcome: ...
+- Model: ...
+- Sensitivity analyses: ...
+:::
+:::
+
+::: {.notes}
+Methods is where the audience decides whether to trust the results. Be precise
+about the population, the outcome, and the analytic model. If the study is
+retrospective, say so. If the sample size was determined post hoc, say so. Never
+hide methodological limitations behind vague language.
+:::
+
+---
+
+## Results — Primary Outcome
+
+FIGURE_PLACEHOLDER: KM curve for primary outcome with risk table, 16:9, full slide width
+
+Key numbers:
+
+- Primary event rate: {{RATE}}% vs {{RATE}}%
+- HR {{HR}} (95% CI {{CI_LOW}}–{{CI_HIGH}}), *p* = {{P}}
+
+::: {.notes}
+Land the headline number first. Then the confidence interval. Then the p-value
+— and only if it is actually informative. If the CI crosses the null, say so
+plainly: the effect estimate is uncertain. Do not oversell.
+:::
+
+---
+
+## Results — Secondary Outcomes
+
+FIGURE_PLACEHOLDER: forest plot of secondary outcomes, 16:9, ~80% slide width
+
+::: {.notes}
+Secondary outcomes support or qualify the primary finding. Walk through them
+briefly. Flag any outcome that pointed the other way. Honesty here earns you
+credibility during Q&A.
+:::
+
+---
+
+## Discussion
+
+- Main finding in context [@citekey3]
+- Strengths
+- Limitations
+- Clinical implications
+
+::: {.notes}
+Put the main finding in one sentence at the top. Compare to the two or three
+most relevant prior studies. Do not cite more than you need. Acknowledge the
+obvious limitations before the audience asks in Q&A — you want to frame the
+limitations yourself, not have them frame you.
+:::
+
+---
+
+## Take-home
+
+> {{TAKE_HOME_MESSAGE}}
+
+::: {.notes}
+One sentence. Repeat the take-home message verbatim. Pause. Thank the audience.
+Advance to the references slide and wait for Q&A. Do not introduce new content
+on this slide.
+:::
+
+---
+
+## References {.smaller}
+
+::: {#refs}
+:::
+
+::: {.notes}
+This slide is auto-populated by Quarto from references.bib. No speaker script
+needed — either skip it in narration or read "References are listed on screen
+for your reference."
+:::

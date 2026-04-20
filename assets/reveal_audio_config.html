@@ -1,0 +1,40 @@
+<!--
+  Reveal.js audio-slideshow plugin configuration.
+  Injected into rendered HTML by scripts/render.sh --with-audio.
+
+  Loads the audio-slideshow plugin from the raj-goel CDN mirror and points it at
+  audio/audio_config.json produced by stitch_audio.py.
+-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rajgoel/reveal.js-plugins@latest/audio-slideshow/plugin.css">
+<script src="https://cdn.jsdelivr.net/gh/rajgoel/reveal.js-plugins@latest/audio-slideshow/plugin.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/rajgoel/reveal.js-plugins@latest/audio-slideshow/recorder.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/RecordRTC/5.6.2/RecordRTC.min.js"></script>
+<script>
+  (function () {
+    if (typeof Reveal === "undefined") {
+      console.warn("Reveal.js not found; audio-slideshow plugin not loaded.");
+      return;
+    }
+    Reveal.configure({
+      audio: {
+        prefix: "audio/",
+        suffix: ".mp3",
+        textToSpeechURL: null,
+        defaultNotes: false,
+        defaultText: false,
+        advance: 0,
+        autoplay: true,
+        playerOpacity: 0.05,
+        playerStyle: "position: fixed; bottom: 4px; left: 25%; width: 50%; height: 34px; z-index: 33;"
+      }
+    });
+    // Fetch audio_config.json to map slide indices to files, if present.
+    fetch("audio/audio_config.json")
+      .then(r => r.ok ? r.json() : null)
+      .then(cfg => {
+        if (!cfg) return;
+        console.log("Loaded audio config:", cfg.total_slides, "slides,", cfg.total_duration, "sec");
+      })
+      .catch(e => console.warn("No audio_config.json found:", e));
+  })();
+</script>
